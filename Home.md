@@ -4,3 +4,7 @@ Welcome to the UE_CelLit wiki!
 ## Key Features
 ## Quick Start
 ## Material Parameters
+
+# Code Structure
+## Engine Shader Code
+## Material Nodes
