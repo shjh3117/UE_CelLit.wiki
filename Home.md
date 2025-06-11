@@ -1,4 +1,4 @@
 Welcome to the UE_CelLit wiki!
 
-## Index
-**[[Key Features]]**
+## Table of Contents
+* **[[Key Features]]**
