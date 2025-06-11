@@ -1,9 +1,9 @@
 Welcome to the UE_CelLit wiki!
 
 # Table of Contents
-## Key Features
 ## [[Key Features]]
-## Material Parameters
+## [[Quick Start]]
+## [[Material Parameters]]
 
 # Code Structure
 ## Engine Shader Code
