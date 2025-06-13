@@ -1,4 +1,4 @@
 Key Features
 
-Discrete shading
-![Discrete shading](https://github.com/user-attachments/assets/061b259e-7cbf-4919-810c-b76f519bd41b)
+Discrete shading based on both direct and indirect lighting
+![Discrete shading based on both direct and indirect lighting](https://github.com/user-attachments/assets/88c0e2d3-c5b2-4ba7-9df5-4782388503b9)
