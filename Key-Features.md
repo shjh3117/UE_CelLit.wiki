@@ -1,7 +1,7 @@
 Key Features
 
 - Discrete shading based on both direct and indirect lighting
-![Discrete shading based on both direct and indirect lighting](https://github.com/user-attachments/assets/88c0e2d3-c5b2-4ba7-9df5-4782388503b9)
+![Discrete shading based on both direct and indirect lighting](https://github.com/user-attachments/assets/d93cbfd2-6393-4165-b5d2-03f37d9d795b)
 
 - Compatible with UE5's PBR
-![Compatible with UE5's PBR](https://github.com/user-attachments/assets/bca94a42-ceb8-4816-87f3-33d2a35aa2d0)
+![Compatible with UE5's PBR](https://github.com/user-attachments/assets/d86cb5d8-84e4-4a40-9272-2f369359e1f7)
