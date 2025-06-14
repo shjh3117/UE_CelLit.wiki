@@ -11,8 +11,8 @@ Since only the CustomData buffer (D) in the GBuffer is modified, UE5's built-in 
 - **Specialized features for facial shading**  
   - **Directional shadow map & reduction of self-shadowing artifacts**  
 <p>
-  <img src="https://github.com/user-attachments/assets/431dce3e-223b-4020-a167-79e47b60366f" width="45%" />
-  <img src="https://github.com/user-attachments/assets/8d45bed4-11c2-4d92-9657-447f69e884ec" width="45%" />
+  <img src="https://github.com/user-attachments/assets/431dce3e-223b-4020-a167-79e47b60366f"/>
+  <img src="https://github.com/user-attachments/assets/8d45bed4-11c2-4d92-9657-447f69e884ec"/>
 </p>  
 A separate shadow map is required. This plugin includes default shadow maps optimized for VRoid models. Two maps are necessary — one for top-down lighting and another for bottom-up lighting scenarios.
 
