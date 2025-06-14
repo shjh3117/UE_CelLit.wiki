@@ -16,7 +16,7 @@ Plugin users are required to prepare a facial shadow map. The plugin includes de
 
   - **Fake Hair Shadow (using custom stencil buffer and scene capture)**  
 ![Fake Hair Shadow](https://github.com/user-attachments/assets/7666c919-2f18-4045-a6ae-85f0d5874a68)  
-Due to limited buffer availability, the AO buffer was repurposed for this effect. However, if you set the minimum value of the AO map to at least 0.01, the buffer can be used without issue. The impact on accuracy is not yet confirmed.
+Due to limited buffer availability, the AO buffer was repurposed for this effect. However, if you set the maximum value of the AO map to at least 0.99, the buffer can be used without issue. The impact on accuracy is not yet confirmed.
 
 - **A simple post-process material for outlining is provided**  
 The outline effect is based on depth detection and includes a few minor enhancements. As it is not directly related to internal rendering, you may consider replacing it with a higher-quality material if needed.
