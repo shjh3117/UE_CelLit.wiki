@@ -8,5 +8,4 @@ Key Features
 
 - Specialized features for facial shading  
   - Directional shadow map & Reducing self-shadowing artifacts  
-![Directional shadow map & Reducing self-shadowing artifacts 1](https://github.com/user-attachments/assets/431dce3e-223b-4020-a167-79e47b60366f)
-![Directional shadow map & Reducing self-shadowing artifacts 2](https://github.com/user-attachments/assets/8d45bed4-11c2-4d92-9657-447f69e884ec)
+![Directional shadow map & Reducing self-shadowing artifacts 1](https://github.com/user-attachments/assets/431dce3e-223b-4020-a167-79e47b60366f)![Directional shadow map & Reducing self-shadowing artifacts 2](https://github.com/user-attachments/assets/8d45bed4-11c2-4d92-9657-447f69e884ec)
