@@ -12,3 +12,5 @@ Key Features
 ![alt text](https://github.com/user-attachments/assets/8d45bed4-11c2-4d92-9657-447f69e884ec)
   - Fake Hair Shadow (Using custom stencil buffer and scene capture)  
 ![Screenshot 2025-06-14 213520](https://github.com/user-attachments/assets/7666c919-2f18-4045-a6ae-85f0d5874a68)
+
+- A simple post-process material for outlining is provided. This is not related to internal rendering.
