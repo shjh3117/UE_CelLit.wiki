@@ -13,4 +13,4 @@ Key Features
   <img src="https://github.com/user-attachments/assets/8d45bed4-11c2-4d92-9657-447f69e884ec" alt="Self-shadowing artifacts" width="45%" />
 </p>
   - Fake Hair Shadow (Using custom stencil buffer and scene capture)  
-![Fake Hair Shadow](https://github.com/user-attachments/assets/88218abd-cd68-4cad-a71b-7d9c9bc4c093)
+![Fake Hair Shadow](https://github.com/user-attachments/assets/88218abd-cd68-4cad-a71b-7d9c9bc4c093)  
