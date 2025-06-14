@@ -1,7 +1,9 @@
 ## Key Features
 
 - **Discrete shading based on both direct and indirect lighting (Lumen)**  
-![Discrete shading based on both direct and indirect lighting](https://github.com/user-attachments/assets/d93cbfd2-6393-4165-b5d2-03f37d9d795b)  
+![Discrete shading based on both direct and indirect lighting 1](https://github.com/user-attachments/assets/d93cbfd2-6393-4165-b5d2-03f37d9d795b)  
+![Discrete shading based on both direct and indirect lighting 2](https://github.com/user-attachments/assets/6eaa1e6a-b6d9-4fd6-ba79-9dd8258ffd65)
+
 In the case of Lumen indirect lighting, the lighting result is simply divided into discrete intervals. Due to noticeable noise, the result is passed through a Gaussian kernel. Please note that any modification in this part must be made in HLSL.
 
 - **Compatible with UE5's PBR**  
