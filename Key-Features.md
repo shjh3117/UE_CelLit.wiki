@@ -6,7 +6,7 @@ Key Features
 - Compatible with UE5's PBR  
 ![Compatible with UE5's PBR](https://github.com/user-attachments/assets/d86cb5d8-84e4-4a40-9272-2f369359e1f7)
 
-- Specialized features for facial shading
+- Specialized features for facial shading  
   - Directional shadow map & Reducing self-shadowing artifacts  
 ![alt text](https://github.com/user-attachments/assets/431dce3e-223b-4020-a167-79e47b60366f)
 ![alt text](https://github.com/user-attachments/assets/8d45bed4-11c2-4d92-9657-447f69e884ec)
