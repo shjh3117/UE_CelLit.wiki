@@ -1,5 +1,6 @@
 Quick Start
 
+# Install Guide
 1. Copy the `CelLit` plugin folder to your project's `/Plugins` directory.  
 2. Launch your project.  
 3. Enable the **CelLit** plugin via the Plugins window.  
