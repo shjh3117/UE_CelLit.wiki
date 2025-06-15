@@ -1,5 +1,5 @@
 ## Quick Start
-
+---
 ### Install Guide  
 1. Copy the `CelLit` plugin folder to your project's `/Plugins` directory.  
 2. Launch your project in Unreal Engine.  
@@ -9,10 +9,7 @@
    **[Shift] + [Ctrl] + [.]**  
 6. Open and run the demo level located at:  
    `/Plugins/CelLit Content/Demo`
-
----
-
-## Shading Models
+### Shading Models
 - **Cloth Shading Model**  
   - Discrete shading  
   - Shading is determined based on the surface normal direction.
