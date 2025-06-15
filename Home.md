@@ -7,6 +7,6 @@ This content was translated using AI. I apologize for any awkward or inappropria
 * [[Quick Start]]
 * [[Material Parameters & Fake Shadow]]
 
-# Code Structure  
-* Engine Shader Code
-* Material Nodes
+# ~~Code Structure~~  
+* ~~Engine Shader Code~~
+* ~~Material Nodes~~
