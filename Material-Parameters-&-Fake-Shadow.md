@@ -33,6 +33,9 @@ This corresponds to the highest bit of `GBuffer.CustomData.z`. It is used in thi
 - **Opacity**  
 For meshes approximately the size of a human face, setting *Opacity* to around **0.25** prevents self-shadowing within the effective coverage range of the facial shadow map.
 
+- **Specular, Metallic, Roughness**  
+These parameters behave the same as in Unreal Engine's standard PBR system.
+
 - **FaceShadowTex**  
 Please refer to [sdf_shadow_threshold_map](https://github.com/akasaki1211/sdf_shadow_threshold_map).  
 This project uses two facial shadow maps to resolve lighting around the jawline—one for light coming from above, and one for light coming from below. Although terminology may differ in various parts of the project (*FaceShadowTex*, *FacialShadowMap*, and *sdf_shadow_threshold_map*), they all refer to the same concept.
